@@ -1,29 +1,52 @@
-# 👋 Hi, I'm Xojimurodov Diyorbek
+# Hey, I'm Diyorbek
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/14/ae/7e/14ae7ede205573466d68eb3a562fe349.gif" height="300" />
-</p>
+### Backend Developer | C# & ASP.NET Core
 
+I'm a beginner Backend Developer from Uzbekistan 🇺🇿 passionate about building reliable, scalable, and maintainable backend applications.
 
-## 🚀 About Me
+I enjoy solving problems, learning new technologies, and turning ideas into real projects.
 
-* 💻 Backend Developer (gaining experience)
-* 🧠 I enjoy solving problems on **HackerRank** and **LeetCode**
-* 📚 Constantly learning and improving my skills
-* 🎯 Focused on clean code & scalable architecture
+---
+
+## 👨‍💻 About Me
+
+- 🔭 Currently working on backend development and personal projects.
+- 🌱 Learning **C#, ASP.NET Core, PostgreSQL, and Software Architecture**.
+- 💻 Interested in REST APIs, database design, and clean code.
+- 🎯 My goal is to become a professional Backend Developer.
+- 📍 Based in Uzbekistan.
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,sqlite,postgres,git,github,postman" />
-</p>
+**Languages & Backend**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**Database & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+
+## 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
 
 ---
 
-## 🌐 Connect with Me
+<p align="center">
+  <i>"Great software is built one line of code at a time."</i>
+</p>
 
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0ABA?style=for-the-badge\&logo=dev.to\&logoColor=white)](https://dev.to/xojimurodov)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)](https://t.me/Xojimurodov9)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/xojimurodoov/profilecard/?igsh=MWhubGNsZDh6eWgzMA==)
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
